@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Advanced programming And mobile DEV",
+    "slug": "advanced-programming-and-mobile-dev",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "56.0.0",
+    "jsEngine": "hermes",
+    "entryPoint": "node_modules/expo/AppEntry.js",
+    "assetBundlePatterns": ["**/*"],
+    "plugins": []
+  }
+}
